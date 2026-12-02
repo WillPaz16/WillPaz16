@@ -36,7 +36,7 @@ Led a team of 4 student analysts overseeing advanced scouting, pitcher developme
 Guided student research teams applying linear algebra, machine learning, and statistical methods to sports analytics projects; led hands-on sessions on web scraping, APIs, and core Python packages.
 
 **Undergraduate Researcher, ICERM at Brown University** (2024)  
-Selected for Summer@ICERM, an 8-week NSF-funded research program in mathematical modeling. On a team of four, scraped and cleaned performance data for 71 professional bareback riders and extended the Colley, Massey, Keener, and PageRank methods to rank them on performance rather than prize money. The best method, an adjusted Colley ranking, picked the better rider about 64% of the time in cross-validation. Co-authored the resulting paper, [Money Bull](https://github.com/WillPaz16/moneybull), published in *Mathematics and Sports* (2025).
+Selected for [Summer@ICERM 2024: Mathematical Models to Predict, Prepare, and Prevent](https://icerm.brown.edu/program/summer@icerm/si-24), an 8-week NSF-funded research program, working in its sports analytics track and giving regular research talks. On a student team of four, scraped and cleaned performance data for 71 professional bareback riders and extended the Colley, Massey, Keener, and PageRank methods to rank them on performance rather than prize money. The best method, an adjusted Colley ranking, picked the better rider about 64% of the time in cross-validation. Co-authored the resulting paper, [Money Bull](https://github.com/WillPaz16/moneybull), published in *Mathematics and Sports* (2025).
 
 **Peer Tutor of Mathematics and Statistics, Miami University** (2023–2026)  
 Level 3 CRLA-certified tutor for mathematics and statistics coursework.
