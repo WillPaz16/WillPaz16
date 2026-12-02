@@ -27,7 +27,7 @@ mathematics + data science @ Miami University.
 ### Professional Experience
 
 **Data Science Intern, Arhaus** (2026)  
-Built an automated document-ingestion pipeline (PostgreSQL + React) for cross-team data workflows, deployed via Azure and Docker, saving the Final Mile team 30 hours of work per week. Developed customer lifetime value models for the customer insights team, creating new customer indicators that inform targeted marketing and retention strategy. Shipped a Snowflake native application (Next.js) to sunset legacy systems, modernize customer survey reporting, and streamline data workflows across teams.
+Built an automated document-ingestion pipeline (PostgreSQL + React) for cross-team data workflows, deployed via Azure and Docker. Developed customer lifetime value models for the customer insights team, creating new customer indicators that inform targeted marketing and retention strategy. Shipped a Snowflake native application (Next.js) to sunset legacy systems, modernize customer survey reporting, and streamline data workflows across teams, saving the Final Mile team 30 hours of work per week.
 
 **Director of Analytics & Head Student Manager, Miami University Baseball** (2023–2026)  
 Led a team of 4 student analysts overseeing advanced scouting, pitcher development plans, and pitch design collaboration with coaching staff. Built and deployed R Shiny/Plotly applications for player analysis; developed Stuff+, Location+, and swing-decision models. See [Miami University Baseball](https://github.com/WillPaz16/miami-baseball) below for the tooling built during this role.
