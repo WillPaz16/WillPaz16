@@ -29,8 +29,8 @@ mathematics + data science @ Miami University.
 **Data Science Intern, Arhaus** (2026)  
 Primary engineer of a content-verification platform (FastAPI, PostgreSQL, React, Docker) that cross-checks product content across decks, PDFs, marketing copy, and Snowflake using fuzzy matching and LLM extraction tested against verified answers. Built a Snowflake-native web app (Next.js) that replaced manual processes and modernized reporting, saving an internal team 30 hours of work per week. Built a two-part customer lifetime value model, and partnered with a PhD researcher on customer segmentation and measuring catalog impact with randomized holdouts.
 
-**Director of Analytics & Head Student Manager, Miami University Baseball** (2023–2026)  
-Led a team of 4 student analysts overseeing advanced scouting, pitcher development plans, and pitch design collaboration with coaching staff. Built and deployed R Shiny/Plotly applications for player analysis; developed Stuff+, Location+, and swing-decision models. See [Miami University Baseball](https://github.com/WillPaz16/miami-baseball) below for the tooling built during this role.
+**Director of Analytics & Head Student Manager, Miami University Baseball** (2024–2026; Student Manager, 2023–2024)  
+Led a team of 4 student analysts overseeing advanced scouting, pitcher development plans, and pitch design collaboration with coaching staff. Built and deployed R Shiny/Plotly applications for player analysis; developed Stuff+, Location+, and swing-decision models. Part of the staff for 3 MAC titles (2025 regular season and tournament, 2026 regular season) and a 2025 NCAA Regional. See [Miami University Baseball](https://github.com/WillPaz16/miami-baseball) below for the tooling built during this role.
 
 **Graduate Teaching Assistant, Polymath Jr.** (2025)  
 Guided student research teams applying linear algebra, machine learning, and statistical methods to sports analytics projects; led hands-on sessions on web scraping, APIs, and core Python packages.
