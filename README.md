@@ -93,12 +93,12 @@ With Mia Adler, Ford McDill, and Tiffanie Ng: developed a novel linear-algebraic
 
 #### Databases
 
-- **[College Baseball Trackman DB](https://github.com/WillPaz16/college-baseball-trackman-db)**: Decomposed national college baseball Trackman data (delivered as flat, per-game pitch-level CSVs) into a 17-table, 3NF-normalized MySQL schema. Hardened it with primary keys, 31 indexes, and real foreign key constraints (cutting a representative join from 15–40 minutes to 47 seconds), and found and fixed a data-integrity bug that had silently broken 100% of catcher-level joins.
+- **[College Baseball Trackman DB](https://github.com/WillPaz16/college-baseball-trackman-db)**: Decomposed national college baseball Trackman data (delivered as flat, per-game pitch-level CSVs) into a 17-table, 3NF-normalized MySQL schema. Hardened it with primary keys, 31 indexes, and real foreign key constraints (a 3.5M×3.5M row join now runs in 47 seconds), and found and fixed a data-integrity bug that had silently broken 100% of catcher-level joins.
 - **[Cobalt Mineral DB](https://github.com/WillPaz16/cobalt-mineral-db)**: Normalized MySQL schema, functional-dependency/normalization analysis, and stored procedures over USGS mineral-deposit data.
 
 #### Machine Learning
 
-- **[ML Classifier Benchmark](https://github.com/WillPaz16/ml-classifier-benchmark)**: Compared 9 classification algorithms (XGBoost, Random Forest, ANN, and more) on windowed sensor data, with full hyperparameter tuning and cross-validation.
+- **[ML Classifier Benchmark](https://github.com/WillPaz16/ml-classifier-benchmark)**: Compared 10 classification algorithms (XGBoost, Random Forest, ANN, and more) on windowed sensor data, with full hyperparameter tuning and cross-validation.
 
 #### Applied Math
 
