@@ -6,7 +6,7 @@
 
 **Mathematics · Data Science · Sports Analytics**
 
-data scientist @ Arhaus · M.S. mathematics, Miami University.
+Data Scientist @ Arhaus · M.S. mathematics, Miami University.
 
 *Exploring exciting and complex problems through mathematics, data, and machine learning*
 
