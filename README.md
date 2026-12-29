@@ -6,7 +6,7 @@
 
 **Mathematics · Data Science · Sports Analytics**
 
-mathematics + data science @ Miami University.
+data scientist @ Arhaus · M.S. mathematics, Miami University.
 
 *Exploring exciting and complex problems through mathematics, data, and machine learning*
 
@@ -19,14 +19,14 @@ mathematics + data science @ Miami University.
 ### About Me
 
 * Master's in Mathematics from Miami University (December 2026).
-* Currently working as a Data Science Intern at Arhaus after spending two years as Director of Analytics with Miami Baseball.
+* Data Scientist at Arhaus, where I started as an intern, after spending two years as Director of Analytics with Miami Baseball.
 * My work tends to sit at the intersection of applied mathematics, statistics, machine learning, and AI, usually with a sports analytics problem attached, most often baseball.
 
 ---
 
 ### Professional Experience
 
-**Data Science Intern, Arhaus** (2026)  
+**Data Scientist, Arhaus** (2026–present; joined as a Data Science Intern)  
 Primary engineer of a content-verification platform (FastAPI, PostgreSQL, React, Docker) that cross-checks product content across decks, PDFs, marketing copy, and Snowflake using fuzzy matching and LLM extraction tested against verified answers. Built a Snowflake-native web app (Next.js) that replaced manual processes and modernized reporting, saving an internal team 30 hours of work per week. Built a two-part customer lifetime value model, and partnered with a PhD researcher on customer segmentation and measuring catalog impact with randomized holdouts.
 
 **Director of Analytics & Head Student Manager, Miami University Baseball** (2024–2026; Student Manager, 2023–2024)  
